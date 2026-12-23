@@ -2,6 +2,8 @@
 
 Campus operations simulator that uses synthetic data to trace disruptions, compare interventions and explain trade-offs in a Next.js sandbox.
 
+[Try the interactive example and watch the walkthrough](https://nikhiljogesh.vercel.app/#Ripple)
+
 ![Ripple interface running locally](preview.jpg)
 
 RIPPLE is a local-only decision-intelligence prototype for complex systems, beginning with a campus operations vertical.
